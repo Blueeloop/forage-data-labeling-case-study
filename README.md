@@ -33,9 +33,20 @@ This repository documents my completion of the Data Labeling job simulation on F
 
 ### Repository Structure
 
-```bash
 
+```text
 ├── README.md
 └── Forage Certification.pdf
- 
+```
 
+## Evidence
+
+[Forage Certification.pdf](Forage%20Certification.pdf) - Data Labeling Job Simulation, issued 18 June 2026. The certificate covers Batch Labeling & PII Awareness Review, and Quality Control & Iteration.
+
+## What is in this repository
+
+`README.md` and `Forage Certification.pdf` only. No labeled message samples or annotation exports are committed.
+
+## Schema axes practised
+
+Intent classification, sentiment analysis and PII detection - the three labeling dimensions named in the task summary. Edge cases were documented with written rationales.
